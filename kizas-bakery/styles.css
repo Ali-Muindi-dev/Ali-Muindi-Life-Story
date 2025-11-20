@@ -1,0 +1,72 @@
+body {
+  font-family: Poppins, sans-serif;
+  background: #f6f2ec;
+  margin: 0;
+  padding: 0;
+}
+
+.flyer-container {
+  width: 850px;
+  margin: auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.header-section {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.logo {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.brand-name {
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #b8860b;
+}
+
+.section-title {
+  color: #8b5e2b;
+  margin-top: 20px;
+  border-bottom: 2px solid #8b5e2b;
+  width: fit-content;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+ 
+}
+
+th {
+  background: #f7ead0;
+  font-weight: 600;
+}
+
+.contact {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.contact p {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.note {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+}
